@@ -109,7 +109,11 @@
     return { errors: errors, first: first };
   }
 
+  var slowTimer = null;
+
   function setSending(on) {
+    clearTimeout(slowTimer);
+    if (on) slowTimer = setTimeout(function () { sendLabel.textContent = "Still sending…"; }, 6000);
     send.disabled = on;
     send.setAttribute("aria-busy", String(on));
     sendLabel.textContent = on ? "Sending…" : "Send request";
