@@ -123,7 +123,7 @@ h1, h2, h3 { text-wrap: balance; }
 /* Textured panels */
 .panel { position: relative; overflow: hidden; border-radius: 14px; }
 .panel > .grain, .panel > .glow { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-.panel > .grain { mix-blend-mode: overlay; }
+.panel > .grain { mix-blend-mode: overlay; background: url("assets/grain.webp") repeat 0 0 / 256px 256px; }
 
 .shot-panel { background: #3c4744; padding: 72px 72px 0; }
 .shot-panel .grain { opacity: .55; }
@@ -347,7 +347,7 @@ h1, h2, h3 { text-wrap: balance; }
   .cites p { font-size: 17px; }
   .features { padding-top: 40px; padding-bottom: 72px; gap: 40px; }
   .feature-list, .followup-panel { flex-basis: 100%; }
-  .feature-list h3 { font-size: 22px; }
+  .feature-list h3 { font-size: 22px; color: var(--muted); }
   .feature-list li { padding: 22px 0; }
   .followup-panel { padding: 32px 16px; min-height: 0; }
   .followup { padding: 20px; }

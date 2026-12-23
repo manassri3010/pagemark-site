@@ -59,15 +59,12 @@
 
 <section id="product" class="wrap" aria-label="Product">
   <div class="panel shot-panel">
-    <svg class="grain" aria-hidden="true" focusable="false">
-      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -0.3"/></filter>
-      <rect width="100%" height="100%" filter="url(#grain)"/>
-    </svg>
+    <div class="grain" aria-hidden="true"></div>
     <div class="glow" aria-hidden="true"></div>
     <div class="shot">
       <picture>
         <source type="image/webp" srcset="/assets/product-1440.webp 1440w, /assets/product.webp 2880w" sizes="(max-width: 1224px) calc(100vw - 80px), 1080px">
-        <img src="/assets/product.png" width="1440" height="900" loading="eager" decoding="async"
+        <img src="/assets/product.png" width="1440" height="900" loading="eager" fetchpriority="high"
              alt="Pagemark answering a question about a lease, with the cited clause shown on the original page">
       </picture>
     </div>
@@ -92,10 +89,7 @@
     <li><h3>Prompt-injection defences</h3></li>
   </ul>
   <div class="panel followup-panel">
-    <svg class="grain" aria-hidden="true" focusable="false">
-      <filter id="grain2"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 -0.3"/></filter>
-      <rect width="100%" height="100%" filter="url(#grain2)"/>
-    </svg>
+    <div class="grain" aria-hidden="true"></div>
     <figure class="followup" aria-label="Example follow-up question and answer" style="margin:0">
       <div class="label">You asked</div>
       <div class="q">What about a pledge?</div>
