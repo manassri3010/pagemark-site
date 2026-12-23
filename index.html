@@ -156,21 +156,21 @@
         <p>My name is
           <label class="sr-only" for="f-name">Your name</label><input class="blank w-name" id="f-name" name="name" type="text" autocomplete="name" placeholder="first and last name" required>
           from
-          <label class="sr-only" for="f-firm">Firm</label><input class="blank w-firm" id="f-firm" name="firm" type="text" autocomplete="organization" placeholder="your firm" required>.</p>
+          <label class="sr-only" for="f-firm">Firm</label><span class="fill"><input class="blank w-firm" id="f-firm" name="firm" type="text" autocomplete="organization" placeholder="your firm" required><span class="stop">.</span></span></p>
         <p>We have
           <span class="chips" role="radiogroup" aria-label="Lawyers at the firm" data-name="lawyers">
             <button type="button" class="chip" role="radio" aria-checked="true" data-value="1-5">1 to 5</button><button type="button" class="chip" role="radio" aria-checked="false" data-value="6-30">6 to 30</button><button type="button" class="chip" role="radio" aria-checked="false" data-value="30+">30+</button>
           </span>
           lawyers in
-          <label class="sr-only" for="f-city">City</label><input class="blank w-city" id="f-city" name="city" type="text" autocomplete="address-level2" placeholder="city">.</p>
+          <label class="sr-only" for="f-city">City</label><span class="fill"><input class="blank w-city" id="f-city" name="city" type="text" autocomplete="address-level2" placeholder="city"><span class="stop">.</span></span></p>
         <p>We'd like it to run
           <span class="chips" role="radiogroup" aria-label="Where it should run" data-name="run_where">
             <button type="button" class="chip" role="radio" aria-checked="true" data-value="own server">on our own server</button><button type="button" class="chip" role="radio" aria-checked="false" data-value="GPU in India">on a GPU in India</button><button type="button" class="chip" role="radio" aria-checked="false" data-value="not sure">not sure yet</button>
-          </span>.</p>
+          </span><span class="stop">.</span></p>
         <p>Please contact me at
-          <label class="sr-only" for="f-email">Work email</label><input class="blank w-email" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@yourfirm.in" required>.</p>
+          <label class="sr-only" for="f-email">Work email</label><span class="fill"><input class="blank w-email" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="name@yourfirm.in" required><span class="stop">.</span></span></p>
         <p>Optionally, I'd ask my case files:
-          <label class="sr-only" for="f-q">A question you would ask (optional)</label><input class="blank w-q" id="f-q" name="question" type="text" placeholder="which leases have a lock-in?">.</p>
+          <label class="sr-only" for="f-q">A question you would ask (optional)</label><span class="fill"><input class="blank w-q" id="f-q" name="question" type="text" placeholder="which leases have a lock-in?"><span class="stop">.</span></span></p>
 
         <div class="sr-only" aria-hidden="true">
           <label for="f-honey">Leave this field empty</label>
