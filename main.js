@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var ENDPOINT = "https://formsubmit.co/ajax/manassri3010@gmail.com";
+  var ENDPOINT = "https://formsubmit.co/ajax/d5c6acdb7593ed67104ba3393828d2b7";
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   var form = document.getElementById("pilot-form");
