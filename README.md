@@ -1,28 +1,28 @@
 # pagemark-site
 
-The marketing site for Pagemark, private legal AI for Indian law firms.
+The marketing site for Pagemark, private legal AI for Indian law firms. Live at https://pagemark-ai.vercel.app.
 
-Plain static files: `index.html`, `styles.css`, `main.js` and `assets/`. No framework and no build step.
+Vite + React, with Motion for the hero chart. The build prerenders the page to static HTML and React hydrates it, so Vercel serves plain files. The previous static version is tagged `v-static-1`.
 
 ## Run locally
 
 ```sh
-python3 -m http.server 8000
+npm install
+npm run dev       # development server
+npm run build     # static build in dist/, prerendered
+npm run preview   # serve the build
 ```
 
-Then open http://localhost:8000.
+## Layout
 
-## Deploy
-
-Hosted on Vercel as a static site. Every push to `main` redeploys.
-
-## Pilot form
-
-The form posts JSON to FormSubmit's AJAX endpoint. No account, cookies or analytics.
+- `src/components/HeroChart.jsx`: cost-per-lawyer chart (drag, hover or arrow keys).
+- `src/data/costs.js`: the numbers behind the chart and where each comes from.
+- `src/components/HowItWorks.jsx` and `src/how/stack.js`: the exploded stack. The artwork and its loop are SVG and CSS; React only holds the selected step.
+- `src/components/PilotForm.jsx`: the pilot request form. It posts JSON to FormSubmit's AJAX endpoint. No account, cookies or analytics.
 
 ## Fonts
 
-Newsreader and Inter are self-hosted from Fontsource (SIL Open Font License, see `assets/fonts/`). `newsreader-rupee-opsz-normal.woff2` is a one-glyph subset of Newsreader's latin-ext file so the ₹ sign renders in Newsreader without loading the full extended set.
+Inter is self-hosted through `@fontsource/inter`. The page makes no third-party requests apart from the form submission.
 
 ## Code
 
